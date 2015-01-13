@@ -77,4 +77,4 @@
 *"gamebomb": <img src="http://static.giantbomb.com/uploads/original/3/38925/2678618-gamebomb.png"></img>
 *"fistpump": <img src="http://static.giantbomb.com/uploads/original/3/38925/2688161-dremoticon.gif"></img>
 *"vibrimote": <img src="http://static.giantbomb.com/uploads/scale_super/3/38925/2689619-vibrimote.gif"></img>
-*"facepalm": <img src="http://static.giantbomb.com/uploads/ignore_jpg_scale_super/3/38925/2690018-facepalm.gif"
+*"facepalm": <img src="http://static.giantbomb.com/uploads/ignore_jpg_scale_super/3/38925/2690018-facepalm.gif"></img>
