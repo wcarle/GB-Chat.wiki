@@ -1,4 +1,5 @@
 Chat Actions:
+
 `        m_Socket.on("initialize", function(user, options)`
 
         `m_Socket.on("initialize_chat", function(options)`
