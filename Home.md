@@ -1,1 +1,3 @@
-Welcome to the GB-Chat wiki!
+Some more info about the chat:
+* [Emotes!](https://github.com/wcarle/GB-Chat/wiki/Emotes!)
+* [Client Side Socket Listeners](https://github.com/wcarle/GB-Chat/wiki/Socket-Listeners-(Client))
